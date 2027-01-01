@@ -3,7 +3,7 @@
 <!-- Welcome words -->
 <h1 style="color: #c1ea09;">Welcome to Xinglong Zhang's GitHub Profile! 👋</h1>
 
-![The Big Lebowski GIF](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2dnMDY4M29sbGF6bG1sMnpsZjkwMnlidDRmYzltZ2xyemdvcjlwbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13HgwGsXF0aiGY/giphy.gif)
+![The Big Lebowski GIF](./assets/big-lebowski.webp)
 
 <!-- World Peaceful words -->
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&width=435&separator=%3C&lines=It%E2%80%99s+not+a+bug;+%3Cit%E2%80%99s+an+undocumented+feature.)](https://git.io/typing-svg)
